@@ -39,3 +39,11 @@ Durante o desenvolvimento deste projeto, aprendi a:
 - .NET Framework  
 - Windows Forms  
 - Visual Studio  
+
+---
+
+## 🚀 Como Executar o Projeto
+
+1. Baixe ou clone este repositório:
+   ```bash
+   git clone https://github.com/PedroInCode/Projeto-Cadastro.git
